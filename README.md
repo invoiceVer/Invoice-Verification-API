@@ -1,9 +1,10 @@
-# 📑 发票查验 API (Invoice Verification API)
+# 📑 发票查验 API/MCP (Invoice Verification API/MCP)
 
 
 一个简单、稳定、快速的 **全国增值税发票/财政票据/电子发票/通用定额发票查验 API**，帮助开发者和企业高效对接发票查验服务。  
 
 ## 🚀 功能特色
+- ✅ 新增发票查验MCP服务，助您的AI变得更强  
 - ✅ 支持全国增值税发票、财政电子票据、定额发票、区块链发票等查验  
 - ✅ 实时查验，返回官方查验结果  
 - ✅ 多语言 SDK：Java、Python、Go、Node.js、C++、C#、PHP  
@@ -36,6 +37,11 @@ curl -X POST https://fpzwcx.com/v1/check_zzs/info \
 
 ## 📚 文档
 完整 API 说明文档 👉 [点击查看](https://fpzwcx.com)  
+
+### 发票查验 MCP 服务
+
+通过 Model Context Protocol (MCP)，您可以直接将发票查验能力无缝集成到 智能体 或企业内部的 AI Agent 中。这使 AI 从“对话工具”升级为“可执行财务任务的智能助手”，显著提升自动化水平和运营效率。👉 [点击查看](https://fpzwcx.com/apiv1/mcpGuide.html)
+
 
 ## 🛠️ SDK 目录
 - [Java SDK](./SDK.md#java)  
